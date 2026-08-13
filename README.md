@@ -4,7 +4,7 @@ An interactive **Power BI dashboard** built to analyze mobile sales performance 
 
 ## 📊 Dashboard Preview
 
-![Mobile Sales Dashboard](screenshot/dashboard.png)
+![Mobile Sales Dashboard](screenshots/dashboard.png)
 
 ## 🎯 Project Objective
 
@@ -267,7 +267,7 @@ mobile-sales-dashboard-power-bi/
 ├── data/
 │   └── Day - 30 - Mobile Sales Data.xlsx
 │
-└── screenshot/
+└── screenshots/
     └── dashboard.png
 ```
 
